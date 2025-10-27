@@ -1,0 +1,17 @@
+sniffer de reseaux wifi acccessible depuis une page web
+
+Après flash :
+
+1. Ouvre le moniteur série → tu verras :
+
+   ```
+   AP up, IP 192.168.4.1
+   Sniffer prêt.
+   ```
+2. Sur ton PC ou smartphone → connecte-toi au Wi-Fi **ESP32_SNIF**.
+3. Ouvre ton navigateur et visite :
+
+   ```
+   http://192.168.4.1/
+   ```
+Tu verras les paquets capturés en direct.
